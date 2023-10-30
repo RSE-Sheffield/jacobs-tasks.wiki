@@ -8,6 +8,7 @@ The difficulty of the task is adaptive, so that as participants answer correctly
 ## Config
 
 This section lists all of the config options available to change and what they do. These do no have default values, so will need to be set to something for the experiment to work.  
+For more general information about config files (e.g. their structure) see the [General Config Info page](../General-Config-info)
 
 ### `fixationDuration`
 Duration (ms) the fixation screen is displayed for
