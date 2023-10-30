@@ -34,8 +34,10 @@ Size of the border around each stimulus in pixels
 This prevents stimuli from being draw directly next to one another.
 
 ### `colours`
-An array of potnetial colours for the stimuli
-The value for this option should always be placed in square brackes, with items seperated by commas. e.g.
+An array of potential colours for the stimuli. There should be at least 1 + (the value of the [[maxValue|Experiment-1#maxvalue]] option) stimuli in the array.  
+e.g. If `maxValue: 8` then there should be 9 items in the array.
+
+The value for this option should always be placed in square brackets, with each item seperated by a comma. e.g.
 ```javascript
 colours: ["red", "blue", "yellow", "green", "LemonChiffon", "#003333", "hsl(300, 100%, 50%)", "magenta", "rgb(128, 255, 255)"],
 ```
@@ -45,7 +47,8 @@ The values in this array can be specified as any combination of:
  - RGB values (e.g. `"rgb(128, 255, 255)"`),
  - HSL values (e.g. `"hsl(300, 100%, 50%)"`)
 
-Colour names are limited to [these 140 named colours](https://www.w3schools.com/colors/colors_names.asp) but more potential colours can be generated in Hex, RBG, or HSL using a [colour picker](https://www.w3schools.com/colors/colors_picker.asp)
+Named colours are limited to [these 140 names](https://www.w3schools.com/colors/colors_names.asp) but more potential colours can be generated in Hex, RBG, or HSL using a [colour picker](https://www.w3schools.com/colors/colors_picker.asp).
+
 
 ### `startValue`
 The starting number of stimuli
