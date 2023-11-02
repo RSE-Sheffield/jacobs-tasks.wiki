@@ -1,1 +1,64 @@
-Placeholder
+# Experiment 2 - Working memory
+
+## Outline
+
+placeholder
+
+## Config
+
+### N_images
+Total number of images available
+
+### radius
+Distance of stimuli from centre of screen
+
+### fixationDuration
+Duration (in ms) the fixation screen is displayed for
+
+### fixationPostTrial
+Duration (ms) of blank screen after the fixation screen
+
+### arrayPostTrial
+Duration (ms) of blank screen after the target array screen
+
+### nItems
+Number of items presented on the target array screen. Maximum 8.
+Can be a single number (e.g. `5`) or an array of numbers of items (e.g. `[2, 6]`)  
+
+### timePerItem
+Duration (in ms) of the target array screen.
+Can be a single number (e.g. `500`) or an array of numbers of items (e.g. `[250, 500]`)  
+
+### probePresent
+Whether the probe presented was in the target array.
+An array of two values: `[true, false]`.
+Can be changed, but not advised.
+
+### nTrialReps
+Number of times the list of trials will be repeated.
+The number of trials in the list is calculated by multiplying the number of items in:
+- nItems
+- timePerItem
+- probePresent
+e.g. if there are two items in each then the number of items in the list will be 2 * 2 * 2 = 8  
+Additionally:
+- If the Meta-Capacity flag is set then 2x trials (is this correct?)
+- If the feedback flag is set then 2x trials
+
+### responseOptions
+Array of labels for the different response options
+
+### metaCapacity
+Flag setting whether meta-capacity prompts are presented in the trial
+
+### metaOptions
+Array of different meta-capacity prompts to be used:
+- `"number"`: Prompt asking participants to indicate how many items they think they will be able to recall
+- `"letter"`: Prompt asking participants to find and click in the letter A
+- `"delay"`: Add a delay in place of the prompt
+
+### metaLetters
+Array of letters that can be presented in the `"letters"` prompt
+
+### feedback
+Flag setting whether feedback is presented after the trial
