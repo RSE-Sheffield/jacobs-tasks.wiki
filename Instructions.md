@@ -19,8 +19,24 @@ will appear on the first page, and:
 
 will appear on the second.
 
-As many pages as needed can be created by adding items to the array.
-
 ## Updating the instruction text
-Instructions can be included in plain text, but you will need to add html for any kind of styling (e.g. bold, etc).
-You can write this manually if you are comfortable with html, or you can use an online editor to convert styled text to html (e.g. [wysiwyghtml.com](https://wysiwyghtml.com/)
+Instructions can be included as plain text, but you will need to add html for any kind of styling (e.g. bold, line breaks, etc).
+You can write this manually if you are comfortable with html, or you can use an online editor to style text and have it automatically converted to html (e.g. [wysiwyghtml.com](https://wysiwyghtml.com/).
+Items can take up multiple lines but a `\` needs to be included where a single item is broken over multiple lines. e.g.:
+```javascript
+var expt1_inst = [
+    "<p>This is placeholder text for the <b>task 1</b>.</p> \
+     <p>Please insert your own instructions</p>",
+    "<p>Press any key to begin the task</p>"
+]
+```
+
+As many pages as needed can be created by adding items to the array. e.g.:
+
+```javascript
+var expt1_inst = [
+    "<p>This is placeholder text for the <b>task 1</b>.</p><p>Please insert your own instructions</p>",
+    "<p>This is an additional page of instructions</p>", 
+    "<p>Press any key to begin the task</p>"
+]
+```
