@@ -1,1 +1,26 @@
-Placeholder
+## Outline
+
+Instructions are set in the `config/instructions.js` file. Within this file there are variables for the instructions for each of the tasks.
+They are structured in the same way:
+```javascript
+var expt1_inst = [
+    "<p>This is placeholder text for the <b>task 1</b>.</p><p>Please insert your own instructions</p>",
+    "<p>Press any key to begin the task</p>"
+]
+```
+The instructions are stored in an array (e.g. `[x, y, z]`) and each item in the array corresponds to a page of instructions on screen. So in the example above:
+
+> This is placeholder text for the **task 1**.  
+> Please insert your own instructions
+
+will appear on the first page, and:
+
+> Press any key to begin the task.  
+
+will appear on the second.
+
+As many pages as needed can be created by adding items to the array.
+
+## Updating the instruction text
+Instructions can be included in plain text, but you will need to add html for any kind of styling (e.g. bold, etc).
+You can write this manually if you are comfortable with html, or you can use an online editor to convert styled text to html (e.g. [wysiwyghtml.com](https://wysiwyghtml.com/)
