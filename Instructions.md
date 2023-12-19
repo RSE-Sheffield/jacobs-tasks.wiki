@@ -21,8 +21,8 @@ will appear on the second.
 
 ## Updating the instruction text
 Instructions can be included as plain text, but you will need to add html for any kind of styling (e.g. bold, line breaks, etc).
-You can write this manually if you are comfortable with html, or you can use an online editor to style text and have it automatically converted to html (e.g. [wysiwyghtml.com](https://wysiwyghtml.com/).
-Items can take up multiple lines but a `\` needs to be included where a single item is broken over multiple lines. e.g.:
+You can write this manually if you are comfortable with html, or you can use an online editor to style text and have it automatically converted to html (e.g. [wysiwyghtml.com](https://wysiwyghtml.com/)).  
+Items can be spread over multiple lines but a `\` needs to be included where a single item is broken over multiple lines. e.g.:
 ```javascript
 var expt1_inst = [
     "<p>This is placeholder text for the <b>task 1</b>.</p> \
