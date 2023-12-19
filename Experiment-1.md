@@ -10,6 +10,12 @@ The difficulty of the task is adaptive, so that as participants answer correctly
 This section lists all of the config options available to change and what they do. These do no have default values, so will need to be set to something for the experiment to work.  
 For more general information about config files (e.g. their structure) see the [General Config Info page](../General-Config-info)
 
+### `run`
+Flag to include/exclude task from overall experiment
+
+### `practice`
+Flag to include/exclude practice trials
+
 ### `fixationDuration`
 Duration (ms) the fixation screen is displayed for
 
@@ -26,12 +32,21 @@ Duration (ms) of blank screen after stimulus
 Number of times the trials should be repeated.  
 By default there are two types of trials ('Probe present in array' and 'Probe absent in array'; distrubuted 50:50), so this value should be half of the total number of trials you want to include.
 
-### `stimSize`
-Size of the stimulus in pixels
+### `stimDims`
+Array contianing the dimensions of the stimuli in pixels: `[w, h]`.
 
-### `stimBord`
-Size of the border around each stimulus in pixels
-This prevents stimuli from being draw directly next to one another.
+### `radius`
+Distance in pixels of the centre of each the stimuli from the centre of the screen
+
+### `radiusJitter`
+Array of 2 integers indicating the bounds of jitter for the radius.
+1st value is the lower bound and second is the upper bound.
+e.g. if `radius` is set to 100 and `radiusJitter` is set to [-10, 10] then the acutal value of radius will be somewhere on a uniform distribution between 90 and 110.
+
+### `angleJitter`
+Array of 2 integers indicating the bounds of jitter for the angle.
+1st value is the lower bound and second is the upper bound.
+e.g. if the angle is set at 45 degrees and `angleJitter` is set to [-2, 2] then the actual angle will be somewhere on a uniform distribution between 43 and 47.
 
 ### `colours`
 An array of potential colours for the stimuli. There should be at least 1 + (the value of the [[maxValue|Experiment-1#maxvalue]] option) stimuli in the array.  
@@ -49,6 +64,8 @@ The values in this array can be specified as any combination of:
 
 Named colours are limited to [these 140 names](https://www.w3schools.com/colors/colors_names.asp) but more potential colours can be generated in Hex, RBG, or HSL using a [colour picker](https://www.w3schools.com/colors/colors_picker.asp).
 
+### `nPositions`
+Integer indicating the number of different potential positions available for stimuli to appear in. Also determines the spacing angle between the stimuli (e.g. 8 positions = 45 degree spacing, 10 positions = 36 degree spacing, 12 positions = 30 degree spacing)
 
 ### `startValue`
 The starting number of stimuli
