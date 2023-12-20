@@ -81,3 +81,17 @@ Number of correct answers to move up the staircase (i.e. increase the diffculty)
 
 ### `staircaseDown`
 Number of incorrect answers to move down the staircase (i.e. decrease the diffculty)
+
+
+## Data
+
+Data for task 1 are recorded in rows with `Screen` == probe and `Task` == 1
+Columns of interest include:
+
+- Probe_present [true or false]
+- Correct_response [expected response, 0: yes or 1: no]
+- Button_pressed [actual response, 0: yes or 1: no]
+- Correct [true or false]
+- RT
+- Probe_colour
+- nTargets
