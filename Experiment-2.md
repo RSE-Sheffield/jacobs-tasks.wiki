@@ -62,3 +62,15 @@ Array of letters that can be presented in the `"letters"` prompt
 
 ### feedback
 Flag setting whether feedback is presented after the trial
+
+## Data
+Data for task 2 are recorded in rows with `Screen` == probe and `Task` == 2  
+Columns of interest include:
+- Probe_present [true or false]
+- Correct_response [expected response, 0: yes or 1: no]
+- Button_pressed [actual response, 0: yes or 1: no]
+- Correct [true or false]
+- RT
+- Probe_colour
+- nTargets
+
