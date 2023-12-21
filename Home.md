@@ -2,10 +2,10 @@ These pages document the tasks developed for Alicia Forsberg's Jacobs foundation
 
 ## The tasks
 Four tasks were developed:  
-Task 1 - Coloured Squared Working Memory
-Task 2 - Images Working Memory
-Task 3 - Visual Search Distractor
-Task 4 - Images Long Term Memory
+Task 1 - Coloured Squared Working Memory  
+Task 2 - Images Working Memory  
+Task 3 - Visual Search Distractor  
+Task 4 - Images Long Term Memory  
 
 You can find more information about each of these tasks, as well as the various settings available in their config files on the pages above.
 
