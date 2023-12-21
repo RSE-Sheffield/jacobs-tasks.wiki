@@ -16,3 +16,11 @@ There is also a dedicated page explaining the structure of the config files. Ple
 ### Instruction files
 
 The instructions for each task are modifiable. The page on the instruction files details their structure.
+
+### Running the tasks locally
+
+PLACEHOLDER
+
+### Running the tasks on Pavlovia
+
+PLACEHOLDER
