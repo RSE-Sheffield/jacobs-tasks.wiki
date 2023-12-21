@@ -1,4 +1,4 @@
-# Experiment 3 - Visual search
+# Task 3 - Visual search distractor
 
 ## Outline
 
