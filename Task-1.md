@@ -1,14 +1,14 @@
-# Experiment 1 - Coloured squares staircase
+# Task 1 - Coloured Squares
 
 ## Outline
 
 This task presents participants with an array of stimuli (differently coloured squares), followed by a probe stimulus (a single coloured square). Participants have to indicate whether the probe stimulus appeared in the array.  
-The difficulty of the task is adaptive, so that as participants answer correctly the task gets harder (more stimuli in the array), and as they answer incorrectly the task gets easier (fewer stimuli in the array). This uses a staircase approach to adapting the diffculty (i.e. `N` correct/incorrect answers makes the task harder/easier; where `N` is specified in the config file)
+The difficulty of the task is adaptive, so that as participants answer correctly the task gets harder (more stimuli in the array), and as they answer incorrectly the task gets easier (fewer stimuli in the array). This uses a staircase approach to adapting the diffculty (i.e. `N` correct/incorrect answers makes the task harder/easier; where `N` is specified in the config file by `staircaseUp`/`staircaseDown`)
 
 ## Config
 
 This section lists all of the config options available to change and what they do. These do no have default values, so will need to be set to something for the experiment to work.  
-For more general information about config files (e.g. their structure) see the [General Config Info page](../General-Config-info)
+For more general information about config files (e.g. their structure) see the [[Config info page|Config-files-info]]
 
 ### `run`
 Flag to include/exclude task from overall experiment
@@ -85,13 +85,13 @@ Number of incorrect answers to move down the staircase (i.e. decrease the diffcu
 
 ## Data
 
-Data for task 1 are recorded in rows with `Screen` == probe and `Task` == 1
+Data for task 1 are recorded in rows where the column `Screen` is probe and the column `Task` is 1
 Columns of interest include:
 
-- Probe_present [true or false]
-- Correct_response [expected response, 0: yes or 1: no]
-- Button_pressed [actual response, 0: yes or 1: no]
-- Correct [true or false]
-- RT
-- Probe_colour
-- nTargets
+- Probe_novel: Was the probe presented novel (i.e. not in the memory array)? [true or false]
+- Correct_response: The expected correct response [0: yes or 1: no]
+- Response: THe participants actual response [0: yes or 1: no]
+- Correct: Was the response given correct [true or false]
+- RT: Reaction time of the response [in ms]
+- Probe_colour: Colour of the probe stimulus
+- nTargets: The number of targets present on screen
