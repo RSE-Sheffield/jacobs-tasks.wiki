@@ -1,4 +1,4 @@
-# Experiment 2 - Working memory
+# Task 2 - Images working memory
 
 ## Outline
 
