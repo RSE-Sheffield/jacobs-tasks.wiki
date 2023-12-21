@@ -1,4 +1,4 @@
-## Copying the experiment
+## Copying the experiment/
 The original copy of the tasks can be found at URL_OF_TASKS_GITLAB_REPO.  
 To make edits to the files in the repository, you will need a copy of the original on your account. You can do this by using the following steps:
 1. Create a New Project:
