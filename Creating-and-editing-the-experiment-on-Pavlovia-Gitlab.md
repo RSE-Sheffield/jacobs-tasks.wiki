@@ -11,7 +11,7 @@ To make edits to the files in the repository, you will need a copy of the origin
     - Enter the URL of the original copy of the tasks (above) in the "Git repository URL" field.
 4. Configure Project Settings:
     - Fill in the project details, such as project name, path, and visibility level.
-    - OPtionally, change the project name to something that will help you remember what study is being run (e.g. Study1-Encoding-Time)
+    - Optionally, change the project name to something that will help you remember what study is being run (e.g. Study1-Encoding-Time)
 5. Click "Create Project":
     - Click the "Create project" button.
 
@@ -38,3 +38,6 @@ You can do this using the following steps:
     - Click the green "Commit" button and your changes will be saved.
 5. Check your changes have altered the experiment on Pavlovia
     - Be sure to test any changes you make by piloting the experiment on Pavlovia before setting it live for participants
+    - It can take a few minutes for Palovia to pick up any changes made, so if you don't see them immediately then try again in 5 mins.
+
+You can use the WebIDE to make multiple changes at a time, as well as create and upload new files.
