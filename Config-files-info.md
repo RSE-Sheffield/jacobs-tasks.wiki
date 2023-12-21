@@ -2,7 +2,7 @@
 
 User editable options for each experiment can be found in that experiment's config file.  
 All config files can be found in the `config/` directory (e.g. `config/expt1_config.js`.  
-These can be edited in most simple text editors (e.g. notepad).
+These can be edited in most simple text editors (e.g. notepad) or using the GitLab WebIDE.
 
 ## General structure
 
