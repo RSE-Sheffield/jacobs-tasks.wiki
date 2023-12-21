@@ -2,10 +2,10 @@ These pages document the tasks developed for Alicia Forsberg's Jacobs foundation
 
 ## The tasks
 Four tasks were developed. Each of these tasks has a dedicated page outlining the task itslef, the configurable options, and the data they return:  
-[[Task 1 - Coloured Squared Working Memory|task-1]]  
-Task 2 - Images Working Memory  
-Task 3 - Visual Search Distractor  
-Task 4 - Images Long Term Memory  
+[[Task 1 - Coloured Squares|task-1]]  
+[[Task 2 - Images working memory|task-2]]  
+[[Task 3 - Visual Search Distractor|task-3]]  
+[[Task 4 - Images Long Term Memory|task-4]]  
 
 ## Config files
 There is a [[dedicated page|Config-files-info]] explaining the overall structure of the config files.  
@@ -20,4 +20,5 @@ PLACEHOLDER
 
 ## Running the tasks on Pavlovia
 
-PLACEHOLDER
+The experiment will be hosted on Pavlovia's Gitlab for online adminstration. This will be the primary version of the experiment and will need to be copied and modified.  
+See [[this page|Creating-and-editing-the-experiment-on-Gitlab-and-Pavlovia]] for details about how to copy and modify the experiment on your own Pavlovia/Gitlab account.
