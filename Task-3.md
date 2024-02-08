@@ -46,6 +46,9 @@ If the upper bound of this parameter plus the upper bound of `startTimeRangeMs` 
 ### `stimulusDims`
 Array of integers specifying the dimensions of the stimuli in pixels `[w, h]`
 
+### `rectDims`
+PLACEHOLDER
+
 ### `squareDims`
 Array of integers specifying the dimensions of the bounding box for each stimuli in pixels `[w, h]`
 
