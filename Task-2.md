@@ -12,6 +12,8 @@ Flag to include/exclude task from overall experiment
 
 ### `practice`
 
+> [!NOTE]
+> Not currently used
 Flag to include/exclude practice trials
 
 ### `nImages`
@@ -20,9 +22,11 @@ Integer specifying total number of images available
 
 ### `nPracImages`
 
-Integer specifying total number of images available for practice (not currently used)
+> [!NOTE]
+> Not currently used
+Integer specifying total number of images available for practice
 
-### `nPos`
+### `nPositions`
 
 Integer indicating the number of different potential positions available for stimuli to appear in. Also determines the spacing angle between the stimuli (e.g. 8 positions = 45 degree spacing, 10 positions = 36 degree spacing, 12 positions = 30 degree spacing).  
 These positions are arranged in a circle around the centre of the screen. They are equally spaced and the distance from the centre is defined by the `radius` parameter (see below).
@@ -83,7 +87,7 @@ The number of trials in the list is calculated by multiplying the number of item
 - nItems
 - timePerItem
 - probePresent
-e.g. if there are two items in each then the number of items in the list will be 2 * 2 * 2 = 8  
+e.g. if there are two items in each then the number of items in the list will be 2 \* 2 \* 2 = 8  
 Additionally:
 - If the Meta-Capacity flag is set then 2x trials (is this correct?)
 - If the feedback flag is set then 2x trials
@@ -132,20 +136,34 @@ Contains two values: `[image_for_positive_feedback, image_for_negative_feedback]
 
 ### `adaptiveEncode` / `adaptiveConsol`
 
+These sections of the configuration file control the if and how the adaptive version of the task works.  
+One object (`adaptiveEncode`) controls the adaptive encoding section, and the other (`adaptiveConsol`) controls the adaptive consolidataion section. These can be active simultaneously.  
+The adaptive duration will be set by the socre from Task 1, and will not run if Task 1 has not been run.
+In the adaptive version of the task the trials wil either be a mixture of adaptive and default trials (i.e. 50% will use an adaptive duration, and 50% will use the default duration), or just adaptive trials (i.e. All trials will use the adaptive duration). By default is is the former 50:50 adaptive:default, but can be controlled using the `adaptivePlaceholder` parameter.
+
 #### `use`
+
+Flag setting whether the adaptive version of the task should be used
 
 #### `regTime`
 
-Default duration (ms) per item for encoding/consolidation.
+Default duration (ms) per item for adaptive encoding/consolidation.
 
 #### `adaptTimes`
-Adaptive durations (ms) per item for encoding/consolidation.  
+
+Adaptive durations (ms) per item for adaptive encoding/consolidation.  
 This is made up of a object containing key-value pairs. THey key is the score the participant received from Task1 and the value is the duration to use.  
 e.g. `2: 700` specifies that if the participant got a score of 2 then they would have a duration of 700 ms per item.
 
 ### `adaptLookBack`
 
+Number of trials to use when determining score from Task 1
+
 ### `adaptivePlaceholder`
+
+Array specifying type of trials to use in adaptive version of the task. Consists of either 1 or 2 values, either `"adapt"` and/or `"reg"`.  
+`"adapt"` trials will use the adaptive duration (`adaptTimes`), while `"reg"` trials will use the default duration (`regTime`).  
+By default this will be `["adapt", "reg"]` which will give 50% adaptive and 50% regular trials.
 
 ## Data
 
