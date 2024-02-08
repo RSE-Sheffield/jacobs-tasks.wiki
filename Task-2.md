@@ -14,6 +14,7 @@ Flag to include/exclude task from overall experiment
 
 > [!NOTE]
 > Not currently used
+
 Flag to include/exclude practice trials
 
 ### `nImages`
@@ -24,6 +25,7 @@ Integer specifying total number of images available
 
 > [!NOTE]
 > Not currently used
+
 Integer specifying total number of images available for practice
 
 ### `nPositions`
@@ -75,9 +77,11 @@ Can be a single number (e.g. `500`) or an array of numbers of items (e.g. `[250,
 
 ### `novelProbe`
 
+> [!CAUTION]
+> Can be changed, but not advised.
+
 Whether the probe presented was in the target array.
 An array of two values: `[true, false]`.
-Can be changed, but not advised.
 
 ### `nTrialReps`
 
