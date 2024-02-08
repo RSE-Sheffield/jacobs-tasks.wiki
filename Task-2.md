@@ -2,7 +2,11 @@
 
 ## Outline
 
-placeholder
+This task presents participants with an array of stimuli  (different pictures), followed by a probe stimulus (a picture). Participants have to indicate whether the probe stimulus appeared in the array or not, and how certain they are of their answer.  
+This task has two optional components, namely feedback and meta-capactiy prompt.
+
+1. As the name suggests the feedback component provides participants with feedback on their response. By default this feedback is only on half of the trials (the other half have the same inter-trial interval with a blank screen).
+2. The meta-capacity prompt asks participants to estimate their working memory after they have seen the array but before they have seen the probe (this condition is called `"number"`). In addition, there are two control conditions: `"letter"` and `"delay"`, see the description of the `metaOptions` parameter for mor infomartion about each.
 
 ## Config
 
@@ -85,16 +89,19 @@ An array of two values: `[true, false]`.
 
 ### `nTrialReps`
 
-Number of times the list of trials will be repeated.
-The number of trials in the list is calculated by multiplying the number of items in:
+Number of times the list of trials will be repeated. The length of the list of trials (and therefore the overall number of trials) will vary depending on a number of factors:
 
-- nItems
-- timePerItem
-- probePresent
-e.g. if there are two items in each then the number of items in the list will be 2 \* 2 \* 2 = 8  
-Additionally:
-- If the Meta-Capacity flag is set then 2x trials (is this correct?)
-- If the feedback flag is set then 2x trials
+- The length of the `nStimuli` array
+- The length of the `timePerItem` array
+- THe length of the `consolidationTime` array
+- The length of the `probePresent` array
+- If the `metaCapacity` flag is set to `true`, the length of the `metaOptions` array
+- If the `feedback` flag is set to `true` the length of the `showFeedbackOptions` array
+
+e.g.
+
+1. If the length of the `nStimuli`, `timePerItem`, `consolidationTime`, and `probePresent` arrays are all $2$ and both the `metaCapacity` and `feedback` flags are set to `false`. Then the length of the list of trials will be: $2 * 2 * 2 * 2 = 16$ and so if `nTrialReps` is set to $5$ then the total number of trials will be: $5 * 16 = 80$.
+2. If the length of the `nStimuli` and `timePerItem` arrays are both $1$, the `probePresent` and `consolidationTime` array lengths are $2$, the `feedback` flag is `false`, and the `metaCapacity` flag is `true` with a length of $3$ for the `metaOptions` array. Then the length of the trial list will be: $1 * 1 * 2 * 2 * 3 = 12$, and if the `nTrialReps` is set to $5$ then the total number of trials will be: $12 * 5 = 60$.
 
 ### `responseOptions`
 
@@ -140,9 +147,11 @@ Contains two values: `[image_for_positive_feedback, image_for_negative_feedback]
 
 ### `adaptiveEncode` / `adaptiveConsol`
 
-These sections of the configuration file control the if and how the adaptive version of the task works.  
+These sections of the configuration file control if and how the adaptive version of the task works.  
 One object (`adaptiveEncode`) controls the adaptive encoding section, and the other (`adaptiveConsol`) controls the adaptive consolidataion section. These can be active simultaneously.  
-The adaptive duration will be set by the socre from Task 1, and will not run if Task 1 has not been run.
+> [!WARNING]
+>The adaptive duration will be set by the score from Task 1, and will not run if Task 1 has not been run.
+
 In the adaptive version of the task the trials wil either be a mixture of adaptive and default trials (i.e. 50% will use an adaptive duration, and 50% will use the default duration), or just adaptive trials (i.e. All trials will use the adaptive duration). By default is is the former 50:50 adaptive:default, but can be controlled using the `adaptivePlaceholder` parameter.
 
 #### `use`
@@ -168,6 +177,9 @@ Number of trials to use when determining score from Task 1
 Array specifying type of trials to use in adaptive version of the task. Consists of either 1 or 2 values, either `"adapt"` and/or `"reg"`.  
 `"adapt"` trials will use the adaptive duration (`adaptTimes`), while `"reg"` trials will use the default duration (`regTime`).  
 By default this will be `["adapt", "reg"]` which will give 50% adaptive and 50% regular trials.
+
+> [!IMPORTANT]
+> If either of the `use` flags in `adaptiveEncode` or `adaptiveConsol` are set then the length of this array will be used in place of the `timePerItem` and `consolidationTime` arrays respectively.
 
 ## Data
 
