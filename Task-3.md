@@ -44,10 +44,10 @@ Array of integers that specify how long a stimuli could appear during a trial. T
 If the upper bound of this parameter plus the upper bound of `startTimeRangeMs` is greter than the `maxTrialLength` parameter then it is likely that some trials will end beofre all of the stimuli have disappeared.
 
 ### `stimulusDims`
-Array of integers specifying the dimensions of the stimuli in pixels `[w, h]`
+Array of integers specifying the dimensions of the stimuli image (mask) in pixels `[w, h]`
 
 ### `rectDims`
-PLACEHOLDER
+Array of integers specifying the dimensions of the stimuli rectangle (colour) in pixels `[w, h]`
 
 ### `squareDims`
 Array of integers specifying the dimensions of the bounding box for each stimuli in pixels `[w, h]`
