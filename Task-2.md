@@ -16,26 +16,32 @@ Flag to include/exclude practice trials
 
 ### `nImages`
 
-Total number of images available
+Integer specifying total number of images available
 
 ### `nPracImages`
 
-Total number of images available for practice (not currently used)
+Integer specifying total number of images available for practice (not currently used)
 
 ### `nPos`
 
-Number of potential different positions the stimuli could be in.  
-Arranged equally spaced in a circle around the centre of the screen.
+Integer indicating the number of different potential positions available for stimuli to appear in. Also determines the spacing angle between the stimuli (e.g. 8 positions = 45 degree spacing, 10 positions = 36 degree spacing, 12 positions = 30 degree spacing).  
+These positions are arranged in a circle around the centre of the screen. They are equally spaced and the distance from the centre is defined by the `radius` parameter (see below).
 
 ### `radius`
 
-Distance of stimuli from centre of screen.
+Distance in pixels of the centre of each the stimuli from the centre of the screen.
 
 ### `radiusJitter`
 
-Array of values
+Array of 2 integers indicating the bounds of jitter for the radius.
+1st value is the lower bound and second is the upper bound.
+e.g. if `radius` is set to 100 and `radiusJitter` is set to [-10, 10] then the acutal value of radius will be somewhere on a uniform distribution between 90 and 110.
 
 ### `angleJitter`
+
+Array of 2 integers indicating the bounds of jitter for the angle.
+1st value is the lower bound and second is the upper bound.
+e.g. if the angle is set at 45 degrees and `angleJitter` is set to [-2, 2] then the actual angle will be somewhere on a uniform distribution between 43 and 47.
 
 ### `fixationDuration`
 
@@ -50,6 +56,8 @@ Duration (ms) of blank screen after the fixation screen
 Duration (ms) of blank screen after the target array screen
 
 ### `stimulusDims`
+
+Array contianing the dimensions of the stimuli in pixels: `[w, h]`.
 
 ### `nStimuli`
 
@@ -98,9 +106,11 @@ Array of different meta-capacity prompts to be used:
 
 ### `metaLetters`
 
-Array of letters that can be presented in the `"letters"` prompt
+Array of letters that can be presented in the `"letters"` prompt.
 
 ### `metaDuration`
+
+Duration (ms) of the meta-capacity prompts.
 
 ### `feedback`
 
@@ -108,17 +118,30 @@ Flag setting whether feedback is presented after the trial
 
 ### `showFeedbackOptions`
 
+Array of options for showing feedback after a trial.  
+By default set to: `[false, true]` meaning that feedback is shown after a trial 50% of the time. Adjusting the number of `true` and `false` values will adjust the frequency that feedback appears, but will also increase the number of trials unless other parameters are also adjusted (e.g. `nTrialReps`).
+
 ### `feedbackDuration`
 
+Duration (ms) of the feedback screen.
+
 ### `feedbackImgs`
+
+Array of images to use for the feedback screen.
+Contains two values: `[image_for_positive_feedback, image_for_negative_feedback]`
 
 ### `adaptiveEncode` / `adaptiveConsol`
 
 #### `use`
 
-#### `regTIme`
+#### `regTime`
+
+Default duration (ms) per item for encoding/consolidation.
 
 #### `adaptTimes`
+Adaptive durations (ms) per item for encoding/consolidation.  
+This is made up of a object containing key-value pairs. THey key is the score the participant received from Task1 and the value is the duration to use.  
+e.g. `2: 700` specifies that if the participant got a score of 2 then they would have a duration of 700 ms per item.
 
 ### `adaptLookBack`
 
