@@ -2,8 +2,8 @@
 
 ## Outline
 
-This task presents participants with an array of stimuli (differently coloured rectangles/birds) and a target colour along the bottom of the screen.  
-Participants have to press the bird that has the same colour as the target. The target colour will change as the task progresses, and the frequency that the target colour can be set in the config file.  
+This task presents participants with an array of stimuli and a target colour along the bottom of the screen.  Currently each stimlus is made up of a coloured square that is covered by a bird outline mask.
+Participants have to press the stimulus that has the same colour as the target. The target colour will change as the task progresses, and the frequency that the target colour can be set in the config file.  
 The overall amount of time participants spend in this task is set by the length that each target is presented for (`blockTimeLimitms`) multiplied by the number of repetitions (`loopRepetitions`)
 
 ## Config
@@ -18,7 +18,7 @@ Flag to include/exclude task from overall experiment
 
 ### `practice`
 
-Flag to include/exclude practice trials
+Flag to include/exclude practice trials (not currently used)
 
 ### `allColours`
 An array of potential colours for the stimuli.  
@@ -50,7 +50,7 @@ Array of integers specifying the dimensions of the stimuli image (mask) in pixel
 Array of integers specifying the dimensions of the stimuli rectangle (colour) in pixels `[w, h]`
 
 ### `squareDims`
-Array of integers specifying the dimensions of the bounding box for each stimuli in pixels `[w, h]`
+Array of integers specifying the dimensions of the bounding box that contians each stimuli in pixels `[w, h]`
 
 ### `posJitterRange`
 Array of integers specifying the range of jitter for the stimuli. The first value is the lower bound and the second is the upper bound. e.g. if set to `[-25, 25]` then each stimuli will be somewhere between -25 and 25 pixels from the centre of the bounding box. This value specifies the jitter range for both the x and y axes, but will generate independent values for each.  
@@ -61,7 +61,7 @@ The number of `loopRepetitions` multiplied by the `blockTimeLimitMs` will give a
 
 ### `stimImgs`
 An array of strings, specifying the stimuli images (in this case a bird tempate with a transparent centre that will be filled by the colour of the square drawn underneath).  
-Can be left empty to 'switch-off' the stimli images, leaving just the coloured squares.
+Can be left empty to 'switch-off' the stimuli images, leaving just the coloured squares.
 
 ### `highScore`
 Integer defining the high-score that will be displayed on screen during the task.
