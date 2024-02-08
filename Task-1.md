@@ -16,6 +16,9 @@ Flag to include/exclude task from overall experiment
 
 ### `practice`
 
+> [!NOTE]
+> Not currently used
+
 Flag to include/exclude practice trials
 
 ### `fixationDuration`
