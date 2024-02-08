@@ -9,7 +9,8 @@ The overall amount of time participants spend in this task is set by the length 
 ## Config
 
 This section lists all of the config options available to change and what they do. These do no have default values, so will need to be set to something for the experiment to work.
-For more general information about config files (e.g. their structure) see the [General Config Info page](https://github.com/RSE-Sheffield/jacobs-tasks/General-Config-info)
+For more general information about config files (e.g. their structure) see the
+[[General Config Info page|General-Config-info]].
 
 ### `run`
 
@@ -21,7 +22,7 @@ Flag to include/exclude practice trials
 
 ### `allColours`
 An array of potential colours for the stimuli.  
-See {insert defining colours page here} for more details about how to define this config parameter.
+See [[Specifying Colours page|Specifying-colours]] for more details about how to define this config parameter.
 
 ### `allPositions`
 An array of potential positions for the stimuli.
