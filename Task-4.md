@@ -37,34 +37,8 @@ Array contianing the dimensions of the stimuli in pixels: `[w, h]`
 
 ### `nTrialReps`
 
-PLACEHOLDER
+PLACEHOLDER - How does this work?
 
 ### `responseOptions`
 
 Array of labels for the different response options.
-
----
-
-> [!NOTE]
-> The following options are only used to generate dummy stimuli when Task 2 has not been run prior to this task. In other situations they have no effect on this task.
-
-### `nImages`
-
-Integer specifying total number of images available.
-
-### `nStimuli`
-
-Array specifying the different conditions for number of items presented in the Task 2 target array (e.g. `[2, 6]`). Maximum 8.
-
-### `timePerItem`
-
-Array specifying the different conditions for duration (in ms) of the Task 2 target array (e.g. `[250, 500]`).  
-
-### `consolidationTime`
-
-Array specifying the different conditions for duration (ms) of the blank screen after the Task 2 target array  (e.g. `[0, 2000]`)
-
-### `novelProbe`
-
-Array specifying the different conditions for whether the probe presented was in the Task 2 target array.
-An array of two values: `[true, false]`.
