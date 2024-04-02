@@ -1,18 +1,23 @@
+# Jacobs foundation grant tasks
+
 These pages document the tasks developed for Alicia Forsberg's Jacobs foundation Grant.
 
 ## The tasks
-Four tasks were developed. Each of these tasks has a dedicated page outlining the task itslef, the configurable options, and the data they return:  
+
+Four tasks were developed. Each of these tasks has a dedicated page outlining the task itself, the configurable options, and the data the task produces:  
 [[Task 1 - Coloured Squares|task-1]]  
 [[Task 2 - Images working memory|task-2]]  
 [[Task 3 - Visual Search Distractor|task-3]]  
 [[Task 4 - Images Long Term Memory|task-4]]  
 
 ## Config files
-There is a [[dedicated page|Config-files-info]] explaining the overall structure of the config files.  
+
+In addition to the information provided about the indivdual configuration options for each task, there is a [[dedicated page|Config-files-info]] explaining the overall structure of the config files.  
 Please refer to this when making substantial changes to ensure that the resulting files are valid. If the config files are invalid then the tasks will not run.
 
 ## Instruction files
-The instructions for each task are modifiable. [[The page on the instruction file|Instructions-file-info]] details their structure.
+
+The instructions for each task are also modifiable. The page on [[the instruction file|Instructions-file-info]] details their structure.
 
 ## Running the tasks locally
 

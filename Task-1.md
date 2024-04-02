@@ -101,7 +101,7 @@ Columns of interest include:
 
 - Probe_novel: Was the probe presented novel (i.e. not in the memory array)? [true or false]
 - Correct_response: The expected correct response [0: yes or 1: no]
-- Response: THe participants actual response [0: yes or 1: no]
+- Response: The participants actual response [0: yes or 1: no]
 - Correct: Was the response given correct [true or false]
 - RT: Reaction time of the response [in ms]
 - Probe_colour: Colour of the probe stimulus

@@ -4,7 +4,7 @@
 
 This task presents participants with a single probe stimulus (a picture) on each trial. Participants have to indicate whether the probe stimulus has appeared in a previous array or not, and how certain they are of their answer.  
 If Task 2 is run before this task then the probes will be generated from that task. The non-novel probes will be taken randomly from the stimuli presented in the target array, minus any presented as probes The novel probes will be taken from the list of all images remaining after Task 2 has been completed.
-If Task 2 has not been run prior to this task, then the probe images will be randomly selected from the list of all images. This is purely for debugging and unlikely to be useful in an experimental situation.
+If Task 2 has not been run prior to this task, then the probe images will be randomly selected from the list of all images. The different conditions will be generated using the values in the Task 2 config file. This is purely for testing/debugging and unlikely to be useful in an experimental situation.
 
 ## Configuration
 
