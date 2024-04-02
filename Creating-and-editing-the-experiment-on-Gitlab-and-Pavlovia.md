@@ -1,6 +1,10 @@
+# Creating and editing the experiment on Gitlab and Pavlovia
+
 ## Copying the experiment
-The original copy of the tasks can be found at URL_OF_TASKS_GITLAB_REPO.  
+
+The original copy of the tasks can be found [here](https://github.com/RSE-Sheffield/jacobs-tasks).  
 To make edits to the files in the repository, you will need a copy of the original on your account. You can do this by using the following steps:
+
 1. Create a New Project:
     - Go to your GitLab dashboard.
     - Click on the "+" button in the top navigation bar.
@@ -18,9 +22,11 @@ To make edits to the files in the repository, you will need a copy of the origin
 This will then create a copy of the experiment on your GitLab account which will also show up on your Pavlovia dashboard.
 
 ## Modifying the experiment
+
 You can modify the experiment on GitLab using the WebIDE.  
 If, for example, we wanted to adjust the starting number of stimuli in task 1, then we would need to modify the value of `startValue` in the `config/expt1_config.js` file.
 You can do this using the following steps:
+
 1. Open the WebIDE
     - Click the "WebIDE" button found on the main page of your repository
 2. Navigate to the `config/expt1_config.js` file
