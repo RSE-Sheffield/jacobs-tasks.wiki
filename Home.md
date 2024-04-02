@@ -21,7 +21,7 @@ The instructions for each task are also modifiable. The page on [[the instructio
 
 ## Running the tasks locally
 
-PLACEHOLDER
+The Github repository includes the `runLocally.html` file. This allows the tasks to be run locally on a machine (i.e. they will open in a web browser, but no internat connection is requried once the tasks are downloaded). More information can be found on [[this page|Running-the-tasks-locally]].
 
 ## Running the tasks on Pavlovia
 
