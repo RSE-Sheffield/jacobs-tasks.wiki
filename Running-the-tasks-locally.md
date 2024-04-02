@@ -10,6 +10,10 @@ If you would like to run the tasks on a device (e.g. tablet, laptop, desktop) th
 
     - This should happen automatically when you try and open the file, but the specifics willl vary from device to device.
 
+3. If the tasks are working correctly then you can modify the config options to specify exactly how you want them to run.
+
+    - Generally it is a good idea to keep an unchanged primary version of the task, make copies for each variant you wish to run (renaming the directory containing all the files accordingly, e.g. `jacobs-tasks-main` to `jacobs-tasks-2consolidatation`), and then edit the config files of these copies. This will minimise the chance that you run the wrong set of tasks at any particular time.
+
 ## Saving data locally
 
 WHen running the tasks locally they will create a csv file of the data at the end of the last task, and this will be downloaded to the device.  
