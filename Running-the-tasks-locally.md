@@ -17,5 +17,4 @@ If you would like to run the tasks on a device (e.g. tablet, laptop, desktop) th
 ## Saving data locally
 
 WHen running the tasks locally they will create a csv file of the data at the end of the last task, and this will be downloaded to the device.  
-The file should end up in the `Downloads` directory of the device in question, but, again, this will differ slightly between devices. Typically, the filename will be the Participant ID followed by the date and time the experiment was run (e.g. if the particiant ID is `P001` and the tasks were run at `15:21 02/04/2024` then the filename will be `P001_20240402T1521.csv`).
-
+The file should end up in the `Downloads` directory of the device in question, but, again, this will differ slightly between devices. Typically, the filename will be the Participant ID followed by the date and time the experiment was run (e.g. if the particiant ID is `P001` and the tasks were run at `15:21:00 02/04/2024` then the filename will be `P001_2024-04-02T152100.csv`).
