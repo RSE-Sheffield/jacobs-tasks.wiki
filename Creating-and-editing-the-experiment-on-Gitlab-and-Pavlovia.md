@@ -12,7 +12,7 @@ To make edits to the files in the repository, you will need a copy of the origin
 2. Choose Import Project:
     - In the "Create a project" page, select the "Repo by URL" tab.
 3. Provide Source Repository URL:
-    - Enter the URL of the original copy of the tasks (above) in the "Git repository URL" field.
+    - Enter the URL of the original copy of the tasks `https://github.com/RSE-Sheffield/jacobs-tasks.git` in the "Git repository URL" field.
 4. Configure Project Settings:
     - Fill in the project details, such as project name, path, and visibility level.
     - Optionally, change the project name to something that will help you remember what study is being run (e.g. Study1-Encoding-Time)
