@@ -27,3 +27,7 @@ The Github repository includes the `runLocally.html` file. This allows the tasks
 
 The experiment will be hosted on Pavlovia's Gitlab for online adminstration. This will be the primary version of the experiment and will need to be copied and modified.  
 See [[this page|Creating-and-editing-the-experiment-on-Gitlab-and-Pavlovia]] for details about how to copy and modify the experiment on your own Pavlovia/Gitlab account.
+
+## Integrating the tasks with Prolific
+
+When the tasks are running on Pavlovia it is possible to set them up to integrate with [Prolific](https://www.prolific.com). This includes saving Prolific ID, Study ID, etc. sent from Prolific, and automatically redirecting participants back to Prolific upon completion to receive their payment. See the [[Prolific integration page|Prolific-integration]] for more inforamtion.
