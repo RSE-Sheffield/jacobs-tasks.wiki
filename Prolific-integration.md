@@ -27,3 +27,4 @@ If the completion code is empty (i.e. `""`) or there is no line for complation c
 
 > [!IMPORTANT]
 > A pop-up may appear when the experiment is redirecting participants back to Prolific. They should click the 'Leave Page' button for the redirection to work.
+> A screen has been added after the experiment has finished informing participants of this. The screen can be switched off by setting the `redirectScreen` parameter in `prolific_config.js` to `false`, and the message displayed can be customised by editing the `redirectMessage` parameter.
