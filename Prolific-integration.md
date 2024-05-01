@@ -25,4 +25,5 @@ As each study receives its own unique completion code you will have to enter it 
 
 If the completion code is empty (i.e. `""`) or there is no line for complation code in the `prolific_config.js` file, then the task will not automatically redirect at the end of the task.
 
-**Note:** A pop-up may appear when the experiment is redirecting participants back to Prolific. They should click the 'Okay' button for the redirection to work.
+> [!IMPORTANT]
+> A pop-up may appear when the experiment is redirecting participants back to Prolific. They should click the 'Leave Page' button for the redirection to work.
