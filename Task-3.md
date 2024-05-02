@@ -79,3 +79,8 @@ Can be left empty to 'switch-off' the stimuli images, leaving just the coloured 
 ### `highScore`
 
 Integer defining the high-score that will be displayed on screen during the task.
+
+## Data
+
+Data for task 3 are recorded in rows with `Screen` == array and `Task` == 3.
+THe only column of interest is the accuracy [-1: incorrect, 0: miss, 1: correct]

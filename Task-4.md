@@ -42,3 +42,20 @@ PLACEHOLDER - How does this work?
 ### `responseOptions`
 
 Array of labels for the different response options.
+
+## Data
+
+Data for task 2 are recorded in rows with `Screen` == probe and `Task` == 4  
+Columns of interest include:
+
+- novel_probe: Was the probe presented novel (i.e. not in the memory array)? [true or false]
+- probe_seen: Did the participant think the probe was in the array? [true or false]
+- expected_response: The expected correct response [0: not seen or 1: seen]
+- accuracy: Was the response given correct [0: no or 1: yes]
+- nItems: The number of targets present on screen
+- Encode_time: Value of encoding time in ms
+- Consol_time: Value of consolidation time in ms
+- RT: Reaction time of the response [in ms]
+- response_confidence: Participant's confidence in their response [0: Sure, 1: Think, 2: Guess]
+
+Rows where nItems, encode_time, and consol_time are balnk are when the probe presented is completely novel (i.e. it is not associated with specific trials conditions from task 2)

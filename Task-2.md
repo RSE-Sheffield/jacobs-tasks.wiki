@@ -186,10 +186,12 @@ By default this will be `["adapt", "reg"]` which will give 50% adaptive and 50% 
 Data for task 2 are recorded in rows with `Screen` == probe and `Task` == 2  
 Columns of interest include:
 
-- Probe_present [true or false]
-- Correct_response [expected response, 0: yes or 1: no]
-- Button_pressed [actual response, 0: yes or 1: no]
-- Correct [true or false]
-- RT
-- Probe_colour
-- nTargets
+- novel_probe: Was the probe presented novel (i.e. not in the memory array)? [true or false]
+- probe_seen: Did the participant think the probe was in the array? [true or false]
+- expected_response: The expected correct response [0: not seen or 1: seen]
+- accuracy: Was the response given correct [0: no or 1: yes]
+- nItems: The number of targets present on screen
+- Encode_time: Value of encoding time in ms
+- Consol_time: Value of consolidation time in ms
+- RT: Reaction time of the response [in ms]
+- response_confidence: Participant's confidence in their response [0: Sure, 1: Think, 2: Guess]

@@ -96,13 +96,13 @@ Number of incorrect answers to move down the staircase (i.e. decrease the diffcu
 
 ## Data
 
-Data for task 1 are recorded in rows where the column `Screen` is probe and the column `Task` is 1
+Data for task 1 are recorded in rows where the column `Screen` == probe and the column `Task` == 1
 Columns of interest include:
 
-- Probe_novel: Was the probe presented novel (i.e. not in the memory array)? [true or false]
-- Correct_response: The expected correct response [0: yes or 1: no]
-- Response: The participants actual response [0: yes or 1: no]
-- Correct: Was the response given correct [true or false]
+- novel_probe: Was the probe presented novel (i.e. not in the memory array)? [true or false]
+- expected_response: The expected correct response [0: yes or 1: no]
+- response: The participants actual response [0: yes or 1: no]
+- accuracy: Was the response given correct [true or false]
 - RT: Reaction time of the response [in ms]
 - Probe_colour: Colour of the probe stimulus
-- nTargets: The number of targets present on screen
+- nItems: The number of targets present on screen
